@@ -1,0 +1,18 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: generator-service
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: qwen2.5:7b
+          temperature: 0.2
+      embedding:
+        options:
+          model: nomic-embed-text
+springdoc:
+  swagger-ui:
+    path: /swagger
